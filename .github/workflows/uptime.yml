@@ -1,0 +1,22 @@
+name: Public web uptime
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,37 * * * *'
+    - cron: '22,52 * * * *'
+
+permissions:
+  contents: read
+
+jobs:
+  public-https:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Read public web health and release
+        env:
+          PROBE_SCOPE: ${{ github.event.schedule == '22,52 * * * *' && 'production' || 'both' }}
+        run: python3 probe.py
