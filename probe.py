@@ -13,7 +13,7 @@ SITES = {
     "production": ("radius.appku.cloud", False),
     "staging": ("staging.radius.appku.cloud", True),
 }
-EXPECTED_RELEASE = ("3.0.24", "2026-11-27")
+EXPECTED_RELEASE = ("3.0.31", "2026-12-05")
 MAX_BYTES = 65536
 
 

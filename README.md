@@ -17,7 +17,7 @@ Lihat waktu aktual dan hasil setiap alamat pada ringkasan run.
 Satu GET HTTPS tanpa login, redirect atau retry per alamat: `/health` harus
 menjawab 200 dengan layanan web yang benar dan status ready; `/runtime-config.json`
 harus menjawab 200 dengan host, mode pratinjau dan rilis yang diharapkan.
-Acuan awal: v3.0.24, tanggal 2026-11-27. Sesuaikan EXPECTED_RELEASE saat
+Acuan saat ini: v3.0.31, tanggal 2026-12-05. Sesuaikan EXPECTED_RELEASE saat
 rilis resmi berubah. Versi berbeda bukan bukti layanan mati.
 
 Jika koneksi, TLS, atau pembacaan tidak selesai, hasilnya tidak konklusif.
